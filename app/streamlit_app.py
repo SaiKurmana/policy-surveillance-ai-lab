@@ -27,6 +27,7 @@ from policylab.qa import ask  # noqa: E402
 from policylab.retrieval import Filters, HybridRetriever  # noqa: E402
 from policylab.store import load_corpus  # noqa: E402
 
+AUTHOR = "Built by Sai Kurmana, MPH, MS, CPHIMS."
 DISCLAIMER = (
     "Independent portfolio project. Not affiliated with, endorsed by, or produced for the CDC or "
     "any government agency. Uses only public-domain documents. AI outputs require human review."
@@ -117,6 +118,7 @@ with st.sidebar:
         help="Required to record review decisions. Stored in the audit trail.",
     )
     st.divider()
+    st.caption(AUTHOR)
     st.caption(DISCLAIMER)
 
 # ---- pages -----------------------------------------------------------------

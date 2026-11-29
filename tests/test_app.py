@@ -31,6 +31,7 @@ def app(tmp_path, monkeypatch):
 def test_every_page_renders_in_demo_mode(app):
     assert not app.exception
     assert any("Demo mode" in w.value for w in app.sidebar.warning)
+    assert any(c.value == "Built by Sai Kurmana, MPH, MS, CPHIMS." for c in app.sidebar.caption)
     for page in PAGES:
         app.sidebar.radio[0].set_value(page).run()
         assert not app.exception, page
